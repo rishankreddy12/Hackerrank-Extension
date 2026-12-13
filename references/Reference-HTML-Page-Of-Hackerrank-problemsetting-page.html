@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<!--
+  Optimized sanitized reference DOM for HackerRank Problem Setter -> Test Cases.
+  Trimmed from the original 6,240-line (~422 KB) full-page capture:
+  - Removed Dark Reader extension styles/attributes, tracking/analytics scripts,
+    unrelated nav/footer/tour templates, and the 44 KB HR.PREFETCH_DATA blob.
+  - Collapsed 88 test-case rows to 3 representative rows covering all observed
+    state combinations (sample=true/additional=false, sample=false/additional=true,
+    sample=false/additional=false) while preserving exact selectors and attributes.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Challenge Edit | HackerRank</title>
+  <meta property="og:url" content="https://www.hackerrank.com/administration/challenges/edit/PLACEHOLDER_CHALLENGE_ID/details">
+  <link href="https://www.hackerrank.com/administration/challenges/edit/PLACEHOLDER_CHALLENGE_ID/details/" rel="canonical">
+  <meta name="csrf-param" content="authenticity_token">
+  <meta name="csrf-token" content="PLACEHOLDER_CSRF_TOKEN">
+  <link rel="stylesheet" media="all" href="https://hrcdn.net/hackerrank/assets/hackerrank_libraries-907e73775a692a7b5ecae8f9a4475ad59b4c57b4ea42ced26708423a9d0a6cc9.css">
+  <link rel="stylesheet" media="all" href="https://hrcdn.net/hackerrank/assets/hackerrank-core2-19554a40d3c77aac139e0711f1c14b398c4825984b63492e48aabe0ed462ee98.css">
+  <link rel="stylesheet" media="all" href="https://hrcdn.net/hackerrank/assets/dashboard-4eb8726b6471e1f45116dd0c77dac3c1eeb7feac69a8b4d2c75f839731915195.css">
+  <link rel="stylesheet" media="all" href="https://hrcdn.net/hackerrank/assets/theme_m_patch-fffd5285ab8a779ee3e5940833a5b527d9ec7bf50682c30567c660d6683fa586.css">
+</head>
+<body id="hr_v2" itemscope="" itemtype="http://schema.org/WebPage">
+  <div id="breadcrumb" style="display: block;">
+    <div class="content-header">
+      <div class="container">
+        <div class="clearfix">
+          <ol itemscope="" itemtype="http://schema.org/BreadcrumbList" class="pull-left mdT msB pjT bcrumb">
+            <li itemprop="itemListElement" itemscope="" itemtype="http://schema.org/ListItem">
+              <a itemprop="item" onclick="window.location.assign('/administration/challenges')" class="backbone cursor" data-analytics="Breadcrumb" data-attr1="Manage Challenges" data-attr2="global" data-attr7="1"><span itemprop="name">Manage Challenges</span></a>
+              <meta itemprop="position" content="1">
+            </li>
+            <li itemprop="itemListElement" itemscope="" itemtype="http://schema.org/ListItem">
+              <i class="icon-right-open mmL"></i>
+              <a itemprop="item" onclick="window.location.assign('/administration/challenges/edit/PLACEHOLDER_CHALLENGE_ID/testcases')" class="backbone cursor" data-analytics="Breadcrumb" data-attr1="Subscription Cost" data-attr2="view" data-attr7="2"><span itemprop="name">Subscription Cost</span></a>
+              <meta itemprop="position" content="2">
+            </li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="content" class="main_content">
+    <div class="administration-challenge-edit">
+      <section class="admin contestedit container content_wrap">
+        <header>
+          <div class="baseless-padded">
+            <div class="clearfix">
+              <h1 class="pull-left lightweight pjT psB">
+                <div class="challenge-name">Subscription Cost</div>
+              </h1>
+            </div>
+            <div class="tabs-cta-wrapper">
+              <ul class="nav-tabs nav admin-tabbed-nav row">
+                <li data-tab="details"><a class="cursor change-tab cep">Details</a></li>
+                <li data-tab="moderators"><a class="cursor change-tab cep">Moderators</a></li>
+                <li data-tab="testcases" class="active"><a class="cursor change-tab cep">Test Cases</a></li>
+                <li data-tab="code-stubs"><a class="cursor change-tab cep">Code Stubs</a></li>
+                <li data-tab="languages"><a class="cursor change-tab cep">Languages</a></li>
+                <li data-tab="settings"><a class="cursor change-tab cep">Settings</a></li>
+                <li data-tab="editorial"><a class="cursor change-tab cep">Editorial</a></li>
+                <li data-tab="custom-checker"><a class="cursor change-tab cep">Custom Checker</a></li>
+              </ul>
+            </div>
+          </div>
+        </header>
+
+        <div class="tabs-body">
+          <div class="tabs-body-inner">
+            <div class="challenge-testcases">
+              <p class="aside block-margin margin-large">Add test cases to judge the correctness of a user’s code. Refer to these <a target="_blank" href="/problemsetter/adding-test-cases">instructions</a> to write a good test case.</p>
+              <p class="aside block-margin margin-large"><a href="http://static.hackerrank.com/helloworld_testcases.zip">Download</a> sample test cases from <a href="https://www.hackerrank.com/helloworldsample/challenges/hello-bob">Hello World challenge</a> to understand the .zip format.</p>
+
+              <div class="row mlB">
+                <div class="pull-right">
+                  <button class="btn btn-text upload-zip msR"><i class="icon-upload"></i>Upload Zip</button>
+                  <button class="btn add-testcase btn-green">+ Add Test Case</button>
+                </div>
+              </div>
+
+              <div class="row">
+                <span id="auto_generate_sample_cases" class="toggle-flag cursor icon-ok green active" data-toggle="auto_generate_sample_cases" data-val="true"></span>
+                <span>Autofill <em>Sample Input</em>, <em>Sample Output</em>, and <em>Explanation</em> fields for all test cases marked as <em>Sample</em>.</span>
+              </div>
+
+              <div class="row">
+                <div class="table-wrap mlT">
+                  <header class="row">
+                    <div class="span1 alignL">
+                      <p>Order <span class="help-prompt pull-right"><i class="icon-help-circled icon-single"></i><span class="help-text">Order in which test cases will get processed.</span></span></p>
+                    </div>
+                    <div class="span2 text-center">
+                      <p>Input <span class="help-prompt"><i class="icon-help-circled icon-single"></i><span class="help-text">Input testcase, will be fed as STDIN for a submission.</span></span></p>
+                    </div>
+                    <div class="span2 text-center">
+                      <p>Output <span class="help-prompt"><i class="icon-help-circled icon-single"></i><span class="help-text">Expected output testcase, will be compared with STDOUT of a submission.</span></span></p>
+                    </div>
+                    <div class="span2 text-center">
+                      <p>Tag <span class="help-prompt"><i class="icon-help-circled icon-single"></i><span class="help-text">Tag your test cases to identify them among other test cases.</span></span></p>
+                    </div>
+                    <div class="span2 text-center">
+                      <p>Sample <span class="help-prompt"><i class="icon-help-circled icon-single"></i><span class="help-text">If enabled, the testcase will no longer be hidden. Generally, its a good idea to set 1 or 2 testcase(s) as sample, it helps users to debug the their code much easier.</span></span></p>
+                    </div>
+                    <div class="span2 text-center">
+                      <p>Additional <span class="help-prompt"><i class="icon-help-circled icon-single"></i><span class="help-text">If enabled, the testcase will be run after the contest ends.</span></span></p>
+                    </div>
+                    <div class="span2 text-center">
+                      <p>Strength <span class="help-prompt"><i class="icon-help-circled icon-single"></i><span class="help-text">Relative strength of the testcase. Used for score distribution.</span></span></p>
+                    </div>
+                    <div class="span2">
+                      <p>Select <span class="help-prompt"><i class="icon-help-circled icon-single"></i><span class="help-text">Select to find out how much test cases contribute to the max score.</span></span></p>
+                    </div>
+                  </header>
+
+                  <div class="table-body mlB text-center">
+                    <!-- Row variant 1: Sample=true, Additional=false, Strength=0 -->
+                    <div id="test-case-PLACEHOLDER_TEST_CASE_ID_001" class="row row-alt" data-index="0" data-id="PLACEHOLDER_TEST_CASE_ID_001">
+                      <div class="order span1 alignL">0</div>
+                      <div class="input span2">
+                        <a href="/rest/administration/challenges/PLACEHOLDER_CHALLENGE_ID/test_cases/PLACEHOLDER_TEST_CASE_ID_001/download?f=input" target="_blank">input00.txt (10 Bytes)</a>
+                      </div>
+                      <div class="output span2">
+                        <a href="/rest/administration/challenges/PLACEHOLDER_CHALLENGE_ID/test_cases/PLACEHOLDER_TEST_CASE_ID_001/download?f=output" target="_blank">output00.txt (4 Bytes)</a>
+                      </div>
+                      <div class="tag span2"><span class="gray-text"><b>-</b></span></div>
+                      <div class="sample span2">
+                        <span class="toggle-flag cursor icon-ok green active" data-id="PLACEHOLDER_TEST_CASE_ID_001" data-toggle="sample" data-val="true"></span>
+                      </div>
+                      <div class="additional span2">
+                        <span class="toggle-flag cursor icon-checkbox-empty" data-id="PLACEHOLDER_TEST_CASE_ID_001" data-toggle="additional" data-val="false"></span>
+                      </div>
+                      <div class="strength span2">
+                        <input class="case-score-text" data-id="PLACEHOLDER_TEST_CASE_ID_001" type="text" size="2" value="0">
+                      </div>
+                      <span hidden="true" data-id="PLACEHOLDER_TEST_CASE_ID_001" class="tick-save-error error">Error: save failed!</span>
+                      <div class="controls span1">
+                        <input type="checkbox" class="testcase-selector mlT" data-score="0" data-id="PLACEHOLDER_TEST_CASE_ID_001">
+                      </div>
+                      <div class="controls span2">
+                        <p>
+                          <button title="more options" class="btn btn-text no-padding cursor edit-test-case" data-index="0" data-id="PLACEHOLDER_TEST_CASE_ID_001"><i class="icon-pencil"></i></button>
+                          <button title="remove" class="cursor pmL btn btn-text remove-test-case" data-index="0" data-id="PLACEHOLDER_TEST_CASE_ID_001"><i class="icon2-delete"></i></button>
+                        </p>
+                      </div>
+                    </div>
+
+                    <!-- Row variant 2: Sample=false, Additional=true, Strength=10 -->
+                    <div id="test-case-PLACEHOLDER_TEST_CASE_ID_002" class="row" data-index="1" data-id="PLACEHOLDER_TEST_CASE_ID_002">
+                      <div class="order span1 alignL">1</div>
+                      <div class="input span2">
+                        <a href="/rest/administration/challenges/PLACEHOLDER_CHALLENGE_ID/test_cases/PLACEHOLDER_TEST_CASE_ID_002/download?f=input" target="_blank">input01.txt (10 Bytes)</a>
+                      </div>
+                      <div class="output span2">
+                        <a href="/rest/administration/challenges/PLACEHOLDER_CHALLENGE_ID/test_cases/PLACEHOLDER_TEST_CASE_ID_002/download?f=output" target="_blank">output01.txt (4 Bytes)</a>
+                      </div>
+                      <div class="tag span2"><span class="gray-text"><b>-</b></span></div>
+                      <div class="sample span2">
+                        <span class="toggle-flag cursor icon-checkbox-empty" data-id="PLACEHOLDER_TEST_CASE_ID_002" data-toggle="sample" data-val="false"></span>
+                      </div>
+                      <div class="additional span2">
+                        <span class="toggle-flag cursor icon-ok green active" data-id="PLACEHOLDER_TEST_CASE_ID_002" data-toggle="additional" data-val="true"></span>
+                      </div>
+                      <div class="strength span2">
+                        <input class="case-score-text" data-id="PLACEHOLDER_TEST_CASE_ID_002" type="text" size="2" value="10">
+                      </div>
+                      <span hidden="true" data-id="PLACEHOLDER_TEST_CASE_ID_002" class="tick-save-error error">Error: save failed!</span>
+                      <div class="controls span1">
+                        <input type="checkbox" class="testcase-selector mlT" data-score="10" data-id="PLACEHOLDER_TEST_CASE_ID_002">
+                      </div>
+                      <div class="controls span2">
+                        <p>
+                          <button title="more options" class="btn btn-text no-padding cursor edit-test-case" data-index="1" data-id="PLACEHOLDER_TEST_CASE_ID_002"><i class="icon-pencil"></i></button>
+                          <button title="remove" class="cursor pmL btn btn-text remove-test-case" data-index="1" data-id="PLACEHOLDER_TEST_CASE_ID_002"><i class="icon2-delete"></i></button>
+                        </p>
+                      </div>
+                    </div>
+
+                    <!-- Repeated rows omitted (original capture had 88 rows: 037 matches row 001; 003..036 and 038..047 match row 002; 048 and 050..088 match row 049). -->
+
+                    <!-- Row variant 3: Sample=false, Additional=false, Strength=10 -->
+                    <div id="test-case-PLACEHOLDER_TEST_CASE_ID_049" class="row row-alt" data-index="48" data-id="PLACEHOLDER_TEST_CASE_ID_049">
+                      <div class="order span1 alignL">48</div>
+                      <div class="input span2">
+                        <a href="/rest/administration/challenges/PLACEHOLDER_CHALLENGE_ID/test_cases/PLACEHOLDER_TEST_CASE_ID_049/download?f=input" target="_blank">input48.txt (10 Bytes)</a>
+                      </div>
+                      <div class="output span2">
+                        <a href="/rest/administration/challenges/PLACEHOLDER_CHALLENGE_ID/test_cases/PLACEHOLDER_TEST_CASE_ID_049/download?f=output" target="_blank">output48.txt (4 Bytes)</a>
+                      </div>
+                      <div class="tag span2"><span class="gray-text"><b>-</b></span></div>
+                      <div class="sample span2">
+                        <span class="toggle-flag cursor icon-checkbox-empty" data-id="PLACEHOLDER_TEST_CASE_ID_049" data-toggle="sample" data-val="false"></span>
+                      </div>
+                      <div class="additional span2">
+                        <span class="toggle-flag cursor icon-checkbox-empty" data-id="PLACEHOLDER_TEST_CASE_ID_049" data-toggle="additional" data-val="false"></span>
+                      </div>
+                      <div class="strength span2">
+                        <input class="case-score-text" data-id="PLACEHOLDER_TEST_CASE_ID_049" type="text" size="2" value="10">
+                      </div>
+                      <span hidden="true" data-id="PLACEHOLDER_TEST_CASE_ID_049" class="tick-save-error error">Error: save failed!</span>
+                      <div class="controls span1">
+                        <input type="checkbox" class="testcase-selector mlT" data-score="10" data-id="PLACEHOLDER_TEST_CASE_ID_049">
+                      </div>
+                      <div class="controls span2">
+                        <p>
+                          <button title="more options" class="btn btn-text no-padding cursor edit-test-case" data-index="48" data-id="PLACEHOLDER_TEST_CASE_ID_049"><i class="icon-pencil"></i></button>
+                          <button title="remove" class="cursor pmL btn btn-text remove-test-case" data-index="48" data-id="PLACEHOLDER_TEST_CASE_ID_049"><i class="icon2-delete"></i></button>
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mlB">
+                <p>You will get <mark id="get-score"> 0.00%</mark> of the maximum score if you pass the selected test cases.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="bottom-bar-wrapper clearfix plB">
+        <div class="bottom-bar ctas clearfix plB">
+          <div class="pull-right plT plR mjB">
+            <button class="preview-challenge btn msR">Preview Challenge</button>
+            <button class="save-challenge btn btn-green">Save Changes</button>
+            <div>
+              <small class="save-challenge error save-error"></small>
+              <small class="save-challenge success save-success"></small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
